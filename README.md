@@ -1,4 +1,4 @@
-# student-records-system-review
+# student_records_system_review
 This pull request introduces the core implementation of the Student Records Management System.
 
 It includes the database schema design, ETL pipeline for structured data ingestion, and a CLI-based application layer to manage students, course enrollments, grades, and attendance. The implementation emphasizes data integrity through normalization, validation, and enforced constraints.
